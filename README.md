@@ -42,7 +42,7 @@ The invite list stays in Google Sheets and is the source of truth. The site asks
 
 | Column | Used for |
 | --- | --- |
-| **Invite** (Yes / Maybe / No) | Only **Yes** households can find themselves. Switch a Maybe to Yes and they can RSVP right away. |
+| **Invite** (Yes / Maybe / No) | **Yes** and **Maybe** households can find themselves and RSVP. **No** households can't. |
 | **Household** | The name guests see, for example "The Smith Family". |
 | **Adult names**, **Kid names** | Extra names to search by, so a first name or a last name both find the household. |
 | **Total** | Seats on the invitation, which is the most that household can RSVP for. |
