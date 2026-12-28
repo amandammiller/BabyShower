@@ -20,8 +20,7 @@ const GUEST_TAB = "";   // name of the tab with your invite list; "" = the first
 const NAME_HEADERS   = ["household", "name on invite", "invitation", "name"]; // shown to the guest
 const SEATS_HEADERS  = ["total", "seats", "party size", "count"];            // seats per invitation
 const SEARCH_HEADERS = ["adult names", "kid names", "also search", "nickname"]; // extra names to match (optional, all used)
-const STATUS_HEADER  = "invite";  // optional column: only rows with one of these values can RSVP
-const CAN_RSVP       = ["yes", "maybe"];
+const STATUS_HEADER  = "invite";  // optional column: only rows whose value is "Yes" can RSVP
 
 const RSVP_TAB = "RSVPs";
 const MAX_RESULTS = 5;
@@ -88,7 +87,7 @@ function guests_() {
     const name = String(row[nameCol]).trim();
     const seats = parseInt(row[seatsCol], 10);
     if (!name || !(seats > 0)) continue;
-    if (statusCol >= 0 && !CAN_RSVP.includes(String(row[statusCol]).trim().toLowerCase())) continue;
+    if (statusCol >= 0 && String(row[statusCol]).trim().toLowerCase() !== "yes") continue;
     list.push({
       id: r + 1, // sheet row number
       name,
