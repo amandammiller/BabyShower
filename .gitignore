@@ -1,0 +1,4 @@
+.DS_Store
+# Unencrypted page and password: never publish these
+src/
+.password
