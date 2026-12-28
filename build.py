@@ -145,6 +145,8 @@ LOCK_PAGE = r"""<!DOCTYPE html>
       document.close();
     }
 
+    const insecure = !window.crypto || !crypto.subtle;
+
     (async () => {
       const saved = localStorage.getItem(KEY);
       if (saved) {
@@ -161,6 +163,10 @@ LOCK_PAGE = r"""<!DOCTYPE html>
       const pw = document.getElementById("pw").value;
       const go = document.getElementById("go"), err = document.getElementById("err");
       if (!pw.trim()) return;
+      if (insecure) {
+        err.textContent = "This page needs a secure connection. Try again in a few minutes, or open it with https://.";
+        return;
+      }
       go.disabled = true; go.textContent = "Opening…"; err.textContent = "";
       const html = await unlock(pw).catch(() => null);
       if (html) {
