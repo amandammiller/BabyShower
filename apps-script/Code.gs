@@ -171,7 +171,7 @@ function saveRsvp_(p) {
   let count = attending === "Yes" ? parseInt(p.count, 10) : 0;
   if (attending === "Yes" && !(count >= 1)) count = 1;
   if (count > g.seats) {
-    return { ok: false, error: `Your invitation has ${g.seats} seat${g.seats === 1 ? "" : "s"}. Please choose up to ${g.seats}.` };
+    return { ok: false, error: `Your invitation is for ${g.seats} guest${g.seats === 1 ? "" : "s"}. Please choose up to ${g.seats}.` };
   }
 
   const sh = rsvpSheet_();
