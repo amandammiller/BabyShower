@@ -66,51 +66,42 @@ LOCK_PAGE = r"""<!DOCTYPE html>
   <meta property="og:description" content="Enter the password from your invitation.">
   <meta property="og:type" content="website">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛵</text></svg>">
+  <link rel="stylesheet" href="https://use.typekit.net/kgl6zac.css">
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: #f5f8fc; color: #1e2b3c;
-      font: 400 17px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+      background: #f3f7fa; color: #4a73b9;
+      font: 400 18px/1.55 "benton-modern-text", Georgia, serif; -webkit-font-smoothing: antialiased;
     }
-    main { width: 100%; max-width: 420px; padding: 32px 22px; text-align: center; }
-    svg { width: 150px; height: auto; display: block; margin: 0 auto 16px; }
-    h1 { font: 500 44px/1.1 "EB Garamond", Garamond, Georgia, serif; margin: 0 0 10px; }
-    h1 .name { color: #264872; }
-    .nowrap { white-space: nowrap; }
-    p { color: #5f6b7a; margin: 0 0 24px; }
+    main { width: 100%; max-width: 440px; padding: 32px 22px; text-align: center; }
+    img { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto 22px;
+          border-radius: 4px; box-shadow: 0 18px 40px -24px rgba(40,70,110,.5); }
+    .eyebrow { font-size: 14px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 2px; color: #4a73b9; }
+    h1 { font: italic 400 54px/1.1 "benton-modern-text", Georgia, serif; margin: 0 0 14px; }
+    p { color: #50699a; margin: 0 0 24px; }
     form { display: flex; gap: 10px; }
     input {
       flex: 1; min-width: 0; font: inherit; color: inherit; padding: 12px 14px;
-      border: 1.5px solid #dbe3ee; border-radius: 12px; background: #fff;
+      border: 1.5px solid #d6e1ec; border-radius: 12px; background: #fff;
     }
-    input:focus { outline: none; border-color: #3a5f8f; box-shadow: 0 0 0 4px rgba(58,95,143,.18); }
+    input::placeholder { color: #8ea3c4; }
+    input:focus { outline: none; border-color: #4a73b9; box-shadow: 0 0 0 4px rgba(74,115,185,.18); }
     button {
-      font: 600 15px/1 "Inter", sans-serif; padding: 12px 22px; border-radius: 999px;
-      border: 0; background: #3a5f8f; color: #fff; cursor: pointer;
+      font: 400 14px/1 "benton-modern-text", Georgia, serif; letter-spacing: .1em; text-transform: uppercase;
+      padding: 12px 22px; border-radius: 999px; border: 0; background: #4a73b9; color: #fff; cursor: pointer;
     }
-    button:hover { background: #264872; }
+    button:hover { background: #3a5d9c; }
     button[disabled] { opacity: .6; cursor: default; }
-    .err { color: #9a3b2e; font-size: 15px; margin: 14px 0 0; min-height: 1.6em; }
+    .err { color: #9a3b2e; font-size: 16px; margin: 14px 0 0; min-height: 1.6em; }
   </style>
 </head>
 <body>
   <main id="lock" hidden>
-    <svg viewBox="0 0 200 130" aria-hidden="true">
-      <path d="M118 18a44 44 0 1 0 38 66A36 36 0 1 1 118 18z" fill="#cddbee"/>
-      <g fill="#8eaad0">
-        <path d="M44 22l2.4 6.6L53 31l-6.6 2.4L44 40l-2.4-6.6L35 31l6.6-2.4z"/>
-        <path d="M170 30l1.6 4.4 4.4 1.6-4.4 1.6L170 42l-1.6-4.4-4.4-1.6 4.4-1.6z"/>
-        <circle cx="160" cy="62" r="2.2"/><circle cx="30" cy="60" r="1.8"/>
-      </g>
-      <path d="M58 118h104a20 20 0 0 0 0-40 28 28 0 0 0-52-8 22 22 0 0 0-34 14 17 17 0 0 0-18 34z"
-            fill="#fff" stroke="#d3deec" stroke-width="2"/>
-    </svg>
-    <h1>Welcome aboard, <span class="nowrap"><span class="name">baby Grant</span>!</span></h1>
+    <img src="img/sailboat-1200.webp" width="1200" height="787" alt="A watercolor sailboat at sea">
+    <p class="eyebrow">Welcome aboard</p>
+    <h1>Baby Grant!</h1>
     <p>Enter the password from your invitation.</p>
     <form id="f">
       <input id="pw" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" autofocus>
