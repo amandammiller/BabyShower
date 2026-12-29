@@ -83,14 +83,14 @@ LOCK_PAGE = r"""<!DOCTYPE html>
     p { color: #50699a; margin: 0 0 24px; }
     form { display: flex; gap: 10px; }
     input {
-      flex: 1; min-width: 0; font: inherit; color: inherit; padding: 12px 14px;
-      border: 1.5px solid #d6e1ec; border-radius: 12px; background: #fff;
+      flex: 1; min-width: 0; height: 48px; font: 400 16px/1.4 "benton-modern-text", Georgia, serif; color: inherit;
+      padding: 0 14px; border: 1.5px solid #d6e1ec; border-radius: 6px; background: #fff;
     }
     input::placeholder { color: #8ea3c4; }
     input:focus { outline: none; border-color: #4a73b9; box-shadow: 0 0 0 4px rgba(74,115,185,.18); }
     button {
       font: 400 14px/1 "benton-modern-text", Georgia, serif; letter-spacing: .1em; text-transform: uppercase;
-      padding: 12px 22px; border-radius: 999px; border: 0; background: #4a73b9; color: #fff; cursor: pointer;
+      height: 48px; padding: 0 20px; border-radius: 6px; border: 0; background: #4a73b9; color: #fff; cursor: pointer;
     }
     button:hover { background: #3a5d9c; }
     button[disabled] { opacity: .6; cursor: default; }
