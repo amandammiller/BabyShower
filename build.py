@@ -164,7 +164,7 @@ LOCK_PAGE = r"""<!DOCTYPE html>
         localStorage.setItem(KEY, pw);
         return show(html);
       }
-      err.textContent = "That password doesn't match. Check your invitation and try again.";
+      err.textContent = "That password doesn’t match. Check your invitation and try again.";
       go.disabled = false; go.textContent = "Open";
     });
   })();
