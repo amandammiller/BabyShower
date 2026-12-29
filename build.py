@@ -78,7 +78,7 @@ LOCK_PAGE = r"""<!DOCTYPE html>
     main { width: 100%; max-width: 440px; padding: 32px 22px; text-align: center; }
     img { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto 22px;
           border-radius: 4px; box-shadow: 0 18px 40px -24px rgba(40,70,110,.5); }
-    .eyebrow { font-size: 14px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 2px; color: #4a73b9; }
+    .eyebrow { font-size: 19px; line-height: 1.3; font-variant-caps: all-small-caps; letter-spacing: .12em; margin: 0 0 2px; color: #4a73b9; }
     h1 { font: italic 400 54px/1.1 "benton-modern-text", Georgia, serif; margin: 0 0 14px; }
     p { color: #50699a; margin: 0 0 24px; }
     form { display: flex; gap: 10px; }
@@ -89,8 +89,8 @@ LOCK_PAGE = r"""<!DOCTYPE html>
     input::placeholder { color: #8ea3c4; }
     input:focus { outline: none; border-color: #4a73b9; box-shadow: 0 0 0 4px rgba(74,115,185,.18); }
     button {
-      font: 400 14px/1 "benton-modern-text", Georgia, serif; letter-spacing: .1em; text-transform: uppercase;
-      height: 48px; padding: 0 20px; border-radius: 6px; border: 0; background: #4a73b9; color: #fff; cursor: pointer;
+      font: 400 18px/1 "benton-modern-text", Georgia, serif; font-variant-caps: all-small-caps; letter-spacing: .08em;
+      height: 48px; padding: 0 20px 3px; border-radius: 6px; border: 0; background: #4a73b9; color: #fff; cursor: pointer;
     }
     button:hover { background: #3a5d9c; }
     button[disabled] { opacity: .6; cursor: default; }
