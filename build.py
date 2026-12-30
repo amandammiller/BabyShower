@@ -86,7 +86,7 @@ LOCK_PAGE = r"""<!DOCTYPE html>
       flex: 1; min-width: 0; height: 48px; font: 400 16px/1.4 "benton-modern-text", Georgia, serif; color: inherit;
       padding: 0 14px; border: 1.5px solid #d6e1ec; border-radius: 6px; background: #fff;
     }
-    input::placeholder { color: #8ea3c4; }
+    input::placeholder { color: #5b729b; opacity: 1; }
     input:focus { outline: none; border-color: #4a73b9; box-shadow: 0 0 0 4px rgba(74,115,185,.18); }
     button {
       font: 400 18px/1 "benton-modern-text", Georgia, serif; font-variant-caps: all-small-caps; letter-spacing: .08em;
